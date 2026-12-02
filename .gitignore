@@ -1,0 +1,29 @@
+# Unity 生成目录 —— 不需要提交
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+.vs/
+.vsconfig
+*.csproj
+*.sln
+
+# Unity 缓存与临时文件
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.tmp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 打包输出（不进源码仓库）
+Builds/
+PVZ_Build/
